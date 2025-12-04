@@ -1,0 +1,16 @@
+name: Hello World
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:  # 允許手動觸發
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: |
+          echo "Hello, GitHub Actions!"
+          echo "我開始學習 CI 了！"
+          date
